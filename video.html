@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Videoen: Fra 3 218 milliarder til 7 milliarder — norsk skatteinngang 2024</title>
+<meta name="description" content="Forklaringsvideo på 5:45 min: fra offentlig forvaltnings totale inntekter på 3 218 mrd. ned til småbedriftenes 7 mrd. i selskapsskatt — 1 av hver 460. krone.">
+
+<!-- Open Graph -->
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="Norsk skatteinngang 2024">
+<meta property="og:title" content="Fra 3 218 milliarder til 7 milliarder — skatteinngangen forklart på 5 minutter">
+<meta property="og:description" content="Småbedriftenes selskapsskatt er 1 av hver 460. krone fellesskapet tar inn. Videoen tar deg fra toppen av skattefjellet og ned, nivå for nivå. Kilder: SSB, Skatteetaten, statsregnskapet 2024.">
+<meta property="og:url" content="https://kattepoter.vercel.app/video.html">
+<meta property="og:image" content="https://kattepoter.vercel.app/og-skattevideo.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:video" content="https://kattepoter.vercel.app/skattevideo-2024.mp4">
+<meta property="og:video:type" content="video/mp4">
+<meta property="og:video:width" content="1920">
+<meta property="og:video:height" content="1080">
+<meta property="og:locale" content="nb_NO">
+
+<!-- Twitter/X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fra 3 218 milliarder til 7 milliarder — skatteinngangen forklart på 5 minutter">
+<meta name="twitter:description" content="Småbedriftenes selskapsskatt er 1 av hver 460. krone fellesskapet tar inn. Kilder: SSB, Skatteetaten, statsregnskapet 2024.">
+<meta name="twitter:image" content="https://kattepoter.vercel.app/og-skattevideo.png">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap');
+:root {
+  --bg: #F4EFE6;
+  --surface: #FBF8F1;
+  --text: #1A1A1A;
+  --text-2: #4A4A4A;
+  --text-3: #7A7A7A;
+  --border: #D8CFB8;
+  --line: #1F4E5F;
+  --smb: #D2691E;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15140F;
+    --surface: #211F18;
+    --text: #ECE5D6;
+    --text-2: #BDB6A6;
+    --text-3: #8E887A;
+    --border: rgba(236,229,214,0.14);
+    --line: #6FB4C6;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+.report-masthead { background: #1A1A1A; }
+.rm-inner {
+  max-width: 980px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 11px 1rem;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.rm-id { font-weight: 700; color: #F4EFE6; }
+.rm-back { color: #D2691E; text-decoration: none; font-weight: 600; white-space: nowrap; }
+.rm-back:hover { color: #F4EFE6; }
+.container { max-width: 980px; margin: 0 auto; padding: 2.5rem 1.5rem 4rem; }
+.eyebrow {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12px;
+  color: var(--text-3);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 8px;
+  font-weight: 500;
+}
+h1 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 32px;
+  font-weight: 500;
+  margin: 0 0 12px;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+.lede { font-size: 17px; color: var(--text-2); margin: 0 0 1.5rem; max-width: 70ch; }
+.player-wrap {
+  background: var(--surface);
+  border: 0.5px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
+}
+video { width: 100%; display: block; border-radius: 8px; background: #000; }
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 0.9rem;
+  font-size: 13px;
+  color: var(--text-3);
+}
+.meta-row a { color: var(--smb); text-decoration: none; font-weight: 600; }
+.meta-row a:hover { text-decoration: underline; }
+.chapters {
+  margin: 2rem 0 0;
+  font-size: 14px;
+  color: var(--text-2);
+}
+.chapters .t {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-3);
+  margin: 0 0 8px;
+  font-weight: 500;
+}
+.chapters ol { margin: 0; padding-left: 1.4rem; columns: 2; column-gap: 3rem; }
+.chapters li { padding: 2px 0; break-inside: avoid; }
+@media (max-width: 640px) { .chapters ol { columns: 1; } }
+</style>
+</head>
+<body>
+
+<div class="report-masthead">
+  <div class="rm-inner">
+    <span class="rm-id">Skatteinngang 2024 · Video</span>
+    <a class="rm-back" href="index.html">&larr; Til hovedrapporten</a>
+  </div>
+</div>
+
+<div class="container">
+  <p class="eyebrow">Norsk skatteinngang · inntektsåret 2024 · 5:45 min</p>
+  <h1>Fra 3 218 milliarder til 7 milliarder</h1>
+  <p class="lede">Videoen tar deg fra toppen av skattefjellet og ned, nivå for nivå: fra offentlig forvaltnings totale inntekter til småbedriftenes selskapsskatt — 1 av hver 460. krone. Norsk tale med undertekster.</p>
+
+  <div class="player-wrap">
+    <video controls preload="metadata" poster="og-skattevideo.png">
+      <source src="skattevideo-2024.mp4" type="video/mp4">
+      Nettleseren din støtter ikke innebygd video. <a href="skattevideo-2024.mp4">Last ned videoen</a>.
+    </video>
+  </div>
+
+  <div class="meta-row">
+    <span>Kilder: SSB tabell 14668 og 10486 · Skatteetaten · statsregnskapet 2024</span>
+    <span><a href="skattevideo-2024.mp4" download>Last ned mp4</a> · <a href="skattedashboard-2024.html">Se dashboardet</a></span>
+  </div>
+
+  <div class="chapters">
+    <p class="t">Ni kapitler</p>
+    <ol>
+      <li>Anslaget — 1 av hver 460. krone</li>
+      <li>Fjellet — 3 218 mrd. og Oljefondet</li>
+      <li>Første kutt — skatt på inntekt og formue</li>
+      <li>Paradokset — 30 selskaper mot 593 777</li>
+      <li>Kasse i kasse — hele hierarkiet</li>
+      <li>Menneskene — hvem småbedriftene er</li>
+      <li>Knappen — hva en satsendring treffer</li>
+      <li>Isfjellet — det reelle bidraget på 205 mrd.</li>
+      <li>Regnestykket — oppsummeringen</li>
+    </ol>
+  </div>
+</div>
+
+</body>
+</html>
